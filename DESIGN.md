@@ -25,7 +25,7 @@ All numbers in the hero and walkthrough are computed from the data at load time.
 ## Layout and encoding
 
 - **Hero:** the answer as a unit chart (one mark per business-output study, grouped by result) with the one-sentence summary and the single canonical caveat, linked to "How to read this".
-- **Walkthrough:** seven steps; one persistent evidence map (rows = 7 practice groups ordered by count, columns = 4 outcome groups). Each mark is one study and opens its note. Steps change the highlighting only, so readers keep their place. On phones the map sticks to the top (about 45% of an 844px screen) and the text scrolls beneath it.
+- **Walkthrough.** Seven steps share one evidence map with seven practice groups ordered by count and four outcome columns. Each mark opens one study note. On wide screens the map stays in view as the reader scrolls. At widths up to 960px, arrows and a topic menu above the map change the highlighting and the finding below it.
 - **Result encoding:** shape *and* color: ▲ improved (green), ◆ mixed (ochre), ▼ worsened (brick), ○ no detectable effect (grey ring), dashed ring unclear. Legible without color. Other steps use filled vs hollow circles in neutral ink.
 - **Text alternative:** "Show the map as a table" gives the same counts with result breakdowns. Each count links to the filtered list. Map marks are not keyboard tab stops; keyboard users reach every study through the table and list.
 - **List:** a compact row: result | title, journal, date, setting, finding, main limitation | design, checking depth, lever (if not employer), links. Default: business output, newest first, 10 rows.
@@ -37,7 +37,7 @@ One system sans-serif for reading and UI; Georgia only for page and section head
 
 ## Interaction
 
-Filters: search, outcome group (default business output), practice, result, design, who decides. Count, rows and CSV share one selection function. Reset restores the defaults. The URL keeps filters and the open study; invalid parameters fall back to defaults. "Show more" moves focus to the first new row. The dialog returns focus on close. The empty state explains that no match does not mean no research exists.
+The Study finder filters by search, outcome group (default business output), practice, result, design and who decides. Outcome shortcuts show totals for the edition. Result buttons show counts after applying all other filters, so readers can compare directions before choosing one. The list count, rows and CSV share one selection function. Reset restores the defaults. The URL keeps filters, ordering and the open study. Invalid parameters fall back to defaults. "Show more" moves focus to the first new row. The dialog returns focus on close. The empty state explains that no match does not mean no research exists.
 
 ## Ten failure-mode checks
 

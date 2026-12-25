@@ -9,8 +9,8 @@ Published page: https://lstehlik2809.github.io/hr-evidence-atlas/
 ## What the page does
 
 1. **Answers first.** The opening shows how many of the 31 business-output studies improved, worsened or had mixed results.
-2. **Walks through the evidence.** Seven scroll steps share one evidence map (practice × outcome measured). Each step changes what the map highlights: where evidence is dense or thin, result direction, backfires, implementation dependence, design strength, and whether an employer can choose the practice.
-3. **Lets readers check every study.** A filterable list (outcome, practice, result, design, who decides) with the finding, main limitation, design, checking depth and paper link. Each study note gives the coding rationale, sample, estimate and date basis. Filters and study notes have shareable URLs; the current selection downloads as CSV.
+2. **Walks through the evidence.** Seven findings share one evidence map of practices and outcomes. Scroll on a desktop or use the arrows and topic menu on smaller screens. Each step highlights a different aspect of the evidence, from gaps in coverage to how the researchers designed their studies.
+3. **Lets readers check every study.** The Study finder filters by keyword, outcome, practice, result, design and who decides. Select a result count to narrow the list or select it again to clear that filter. Each study note gives the finding, main limitation, coding rationale, sample, estimate, date basis and paper link. Copy a link to the filtered list or an individual study, or download the selection as CSV.
 
 `index.html` is self-contained: HTML, CSS, JavaScript and data in one file, with no build step for readers, no external fonts and no analytics.
 
