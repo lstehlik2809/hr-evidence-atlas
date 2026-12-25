@@ -26,14 +26,14 @@ All numbers in the hero and walkthrough are computed from the data at load time.
 
 - **Hero:** the answer as a unit chart (one mark per business-output study, grouped by result) with the one-sentence summary and the single canonical caveat, linked to "How to read this".
 - **Walkthrough.** Seven steps share one evidence map with seven practice groups ordered by count and four outcome columns. Each mark opens one study note. On wide screens the map stays in view as the reader scrolls. At widths up to 960px, arrows and a topic menu above the map change the highlighting and the finding below it.
-- **Result encoding:** shape *and* color: ▲ improved (green), ◆ mixed (ochre), ▼ worsened (brick), ○ no detectable effect (grey ring), dashed ring unclear. Legible without color. Other steps use filled vs hollow circles in neutral ink.
+- **Result encoding.** ▲ improved (green), ◆ mixed (purple), ▼ worsened (rust), ○ no detectable effect (slate ring), dashed slate ring for unclear. The shapes remain legible without color. Design and decision steps use filled petrol and hollow slate circles.
 - **Text alternative:** "Show the map as a table" gives the same counts with result breakdowns. Each count links to the filtered list. Map marks are not keyboard tab stops; keyboard users reach every study through the table and list.
 - **List:** a compact row: result | title, journal, date, setting, finding, main limitation | design, checking depth, lever (if not employer), links. Default: business output, newest first, 10 rows.
 - **Caveats:** stated once in "How to read this", plus the main limitation on each study. Not repeated elsewhere.
 
 ## Visual system
 
-One system sans-serif for reading and UI; Georgia only for page and section headings, never italic. No monospace, no decorative labels, no gradients. Minimum text 12px; body 16–17px. Color tokens are on `:root`. Direction colors are reserved for results only. Caveats use neutral ink and grey rules, so "limitation" never reads as "worsened". Text contrast ≥ 5:1 on all surfaces; marks and input borders ≥ 3:1.
+One system sans-serif for reading and UI, Georgia for page and section headings. Minimum text 12px, body 16–17px. The People Analytics tokens on `:root` match `pa_charts.R` and `pa_charts.py`. The paper background uses pale highlights, petrol for primary marks and actions, and slate for comparisons. Green, purple and rust are reserved for results. Steps 4 and 5 fade other marks to the context color until hover or focus. Text contrast ≥ 5:1, active marks and input borders ≥ 3:1.
 
 ## Interaction
 
